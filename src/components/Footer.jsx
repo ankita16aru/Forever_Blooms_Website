@@ -25,20 +25,20 @@ const footerLinks = {
 const contactItems = [
   {
   label: "Instagram",
-  value: "@foreverblooms.studio",
-  href: "https://www.instagram.com/",
+  value: "@forever._.blooms._",
+  href: "https://www.instagram.com/forever._.blooms._?igsh=b29sODZ5dHptMGJk",
   icon: Camera,
 },
   {
     label: "WhatsApp",
-    value: "+91 98765 43210",
-    href: "https://wa.me/919876543210",
+    value: "+91 8945865051",
+    href: "https://wa.me/918945865051",
     icon: MessageCircle,
   },
   {
     label: "Email",
-    value: "hello@foreverblooms.in",
-    href: "mailto:hello@foreverblooms.in",
+    value: "akanchhakumari648@gmail.com",
+    href: "mailto:akanchhakumari648@gmail.com",
     icon: Mail,
   },
 ];
@@ -74,11 +74,11 @@ export default function Footer() {
 
             <div className="mt-7 space-y-4 text-sm text-white/65">
               <a
-                href="tel:+919876543210"
+                href="tel:+918945685051"
                 className="flex w-fit items-center gap-3 rounded-full outline-none transition duration-300 hover:text-[#e7b8b2] focus-visible:ring-2 focus-visible:ring-[#c9a46a] focus-visible:ring-offset-4 focus-visible:ring-offset-[#2f2a25]"
               >
                 <Phone className="h-4 w-4" strokeWidth={1.8} />
-                +91 98765 43210
+                +91 89456 85051
               </a>
 
               <p className="flex items-center gap-3">

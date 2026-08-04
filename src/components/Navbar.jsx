@@ -12,7 +12,7 @@ import {
 const navItems = [
   { label: "Home", href: "#" },
   { label: "Shop", href: "#shop" },
-  { label: "Build Your Bouquet", href: "#build-your-bouquet" },
+  //{ label: "Build Your Bouquet", href: "#build-your-bouquet" },
   { label: "Collections", href: "#collections" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },

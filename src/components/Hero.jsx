@@ -44,12 +44,6 @@ export default function Hero() {
               <ArrowRight className="h-4 w-4 transition duration-300 group-hover:translate-x-1" />
             </a>
 
-            <a
-              href="#customize"
-              className="inline-flex w-full items-center justify-center rounded-full border border-white/70 bg-white/45 px-7 py-4 text-sm font-semibold tracking-wide text-[#3f3933] shadow-[0_16px_40px_rgba(185,139,115,0.1)] backdrop-blur-xl transition duration-300 hover:-translate-y-0.5 hover:bg-white/75 hover:text-[#b98b73] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a46a] focus-visible:ring-offset-4 sm:w-auto"
-            >
-              Customize Bouquet
-            </a>
           </div>
 
           <div className="mt-10 grid grid-cols-3 gap-3 rounded-[2rem] border border-white/60 bg-white/35 p-3 text-center shadow-[0_24px_70px_rgba(120,83,74,0.08)] backdrop-blur-xl">

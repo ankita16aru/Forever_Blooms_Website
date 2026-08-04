@@ -1,3 +1,10 @@
+import insta1 from "../assets/instagram/insta1.jpg";
+import insta2 from "../assets/instagram/insta2.jpg";
+import insta3 from "../assets/instagram/insta3.jpg";
+import insta4 from "../assets/instagram/insta4.jpg";
+import insta5 from "../assets/instagram/insta5.jpg";
+import insta6 from "../assets/instagram/insta6.jpg";
+
 import { ArrowUpRight, Heart, Camera, MessageCircle } from "lucide-react";
 
 const instagramPosts = [
@@ -6,48 +13,42 @@ const instagramPosts = [
     title: "Blush tulip bouquet for a birthday surprise",
     likes: "2.4k",
     comments: "128",
-    image:
-      "https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=900&q=80",
+    image: insta1,
   },
   {
     id: 2,
     title: "Rose gold forever roses from our studio table",
     likes: "3.1k",
     comments: "214",
-    image:
-      "https://images.unsplash.com/photo-1518709779341-56cf4535e94b?auto=format&fit=crop&w=900&q=80",
+    image: insta2,
   },
   {
     id: 3,
     title: "Soft green wrapping for custom handmade blooms",
     likes: "1.8k",
     comments: "96",
-    image:
-      "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=900&q=80",
+    image: insta3,
   },
   {
     id: 4,
     title: "Sunflower keepsake bouquet styled in morning light",
     likes: "2.9k",
     comments: "176",
-    image:
-      "https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=900&q=80",
+    image: insta4,
   },
   {
     id: 5,
     title: "Petite floral keychains packed for gifting",
     likes: "1.5k",
     comments: "82",
-    image:
-      "https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=900&q=80",
+    image: insta5,
   },
   {
     id: 6,
     title: "Luxury hamper with handcrafted forever florals",
     likes: "3.7k",
     comments: "241",
-    image:
-      "https://images.unsplash.com/photo-1526047932273-341f2a7631f9?auto=format&fit=crop&w=900&q=80",
+    image: insta6,
   },
 ];
 
@@ -63,7 +64,7 @@ export default function InstagramFeed() {
             </p>
 
             <h2 className="mt-3 font-serif text-4xl tracking-tight text-[#2f2a25] sm:text-5xl">
-              Follow the Forever Blooms Studio
+              Follow the Forever Blooms Store
             </h2>
 
             <p className="mt-4 text-base leading-7 text-[#6b6259]">
@@ -73,12 +74,12 @@ export default function InstagramFeed() {
           </div>
 
           <a
-            href="https://www.instagram.com/"
+            href="https://www.instagram.com/forever._.blooms._?igsh=b29sODZ5dHptMGJk"
             target="_blank"
             rel="noreferrer"
             className="group inline-flex w-fit items-center justify-center gap-2 rounded-full bg-[#2f2a25] px-6 py-3.5 text-sm font-semibold text-white shadow-[0_18px_50px_rgba(47,42,37,0.2)] transition duration-300 hover:-translate-y-0.5 hover:bg-[#443a33] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c9a46a] focus-visible:ring-offset-4"
           >
-            Follow Forever Blooms
+            Follow Forever Blooms in Instagram
             <ArrowUpRight className="h-4 w-4 transition duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
           </a>
         </div>
@@ -104,7 +105,7 @@ export default function InstagramFeed() {
 function InstagramPost({ post, className = "" }) {
   return (
     <a
-      href="https://www.instagram.com/"
+      href="https://www.instagram.com/forever._.blooms._?igsh=b29sODZ5dHptMGJk "
       target="_blank"
       rel="noreferrer"
       aria-label={`View Instagram post: ${post.title}`}

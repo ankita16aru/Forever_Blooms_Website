@@ -1,46 +1,53 @@
 import { ArrowUpRight } from "lucide-react";
 
+import tulipImg from "../assets/categories/tulips.png";
+import roseImg from "../assets/categories/roses.png";
+import sunflowerImg from "../assets/categories/sunflowers.png";
+import lilyImg from "../assets/categories/lilies.png";
+import keychainImg from "../assets/categories/keychains.png";
+import giftHamperImg from "../assets/categories/giftHampers.png";
+
 const categories = [
   {
-    name: "Tulips",
-    description: "Soft, sculptural blooms in blush and cream",
-    image:
-      "[images.unsplash.com](https://images.unsplash.com/photo-1520763185298-1b434c919102?auto=format&fit=crop&w=1000&q=80)",
+    name: "Tulip Bouquets",
+    description:
+      "Elegant handcrafted tulip bouquets made with premium pipe cleaners.",
+    image: tulipImg,
     span: "lg:col-span-2",
   },
   {
-    name: "Roses",
-    description: "Timeless elegance, hand-tied to order",
-    image:
-      "[images.unsplash.com](https://images.unsplash.com/photo-1518709779341-56cf4535e94b?auto=format&fit=crop&w=1000&q=80)",
+    name: "Rose Bouquets",
+    description:
+      "Classic handmade roses crafted to bloom forever.",
+    image: roseImg,
     span: "lg:col-span-1",
   },
   {
-    name: "Sunflowers",
-    description: "Warm, radiant statement arrangements",
-    image:
-      "[images.unsplash.com](https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=1000&q=80)",
+    name: "Sunflower Bouquets",
+    description:
+      "Bright and cheerful handmade sunflowers for every special moment.",
+    image: sunflowerImg,
     span: "lg:col-span-1",
   },
   {
-    name: "Lilies",
-    description: "Graceful fragrance for quiet luxury",
-    image:
-      "[images.unsplash.com](https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1000&q=80)",
+    name: "Lily Bouquets",
+    description:
+      "Graceful handmade lily bouquets designed with love.",
+    image: lilyImg,
     span: "lg:col-span-1",
   },
   {
-    name: "Keychains",
-    description: "Miniature forever blooms to carry daily",
-    image:
-      "[images.unsplash.com](https://images.unsplash.com/photo-1561181286-d3fee7d55364?auto=format&fit=crop&w=1000&q=80)",
+    name: "Floral Keychains",
+    description:
+      "Cute mini floral keychains that carry a forever bloom everywhere.",
+    image: keychainImg,
     span: "lg:col-span-1",
   },
   {
     name: "Gift Hampers",
-    description: "Curated blooms paired with fine keepsakes",
-    image:
-      "[images.unsplash.com](https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=1000&q=80)",
+    description:
+      "Thoughtfully curated handmade gift hampers for every celebration.",
+    image: giftHamperImg,
     span: "lg:col-span-2",
   },
 ];
@@ -53,12 +60,15 @@ export default function Categories() {
           <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[#b98b73]">
             Explore
           </p>
+
           <h2 className="mt-3 font-serif text-4xl tracking-tight text-[#2f2a25] sm:text-5xl">
-            Shop by category
+            Explore Our Collections
           </h2>
+
           <p className="mt-4 text-base leading-7 text-[#6b6259]">
-            From everlasting bouquets to gifts made to keep, find the blooms
-            suited to your moment.
+            Discover our handcrafted pipe cleaner bouquets, floral keychains,
+            and thoughtful gift hampers—designed to create memories that last
+            forever.
           </p>
         </div>
 
@@ -80,7 +90,7 @@ function CategoryCard({ name, description, image, span }) {
     >
       <img
         src={image}
-        alt={`${name} — Forever Blooms category`}
+        alt={name}
         loading="lazy"
         className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-110"
       />
@@ -92,12 +102,13 @@ function CategoryCard({ name, description, image, span }) {
           <h3 className="font-serif text-2xl text-white sm:text-3xl">
             {name}
           </h3>
-          <p className="mt-1 max-w-xs text-sm leading-5 text-white/75 opacity-0 transition duration-500 group-hover:opacity-100">
+
+          <p className="mt-1 max-w-xs text-sm leading-5 text-white/80 opacity-0 transition duration-500 group-hover:opacity-100">
             {description}
           </p>
         </div>
 
-        <span className="grid h-10 w-10 shrink-0 -translate-y-1 place-items-center rounded-full bg-white text-[#2f2a25] opacity-0 shadow-md transition duration-500 group-hover:translate-y-0 group-hover:opacity-100">
+        <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-white text-[#2f2a25] opacity-0 shadow-md transition duration-500 group-hover:opacity-100">
           <ArrowUpRight className="h-4 w-4" strokeWidth={2} />
         </span>
       </div>
